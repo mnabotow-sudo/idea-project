@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #0b1628;
+    color: #ffffff;
+}
+
+.site-header {
+    width: 100%;
+    background-color: #0e1d35;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 12px 24px;
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo-img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.logo-title {
+    color: #f4b740;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.logo-sub {
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    margin-top: 2px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: nowrap;
+}
+
+.nav-link {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 6px 10px;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    color: #f4b740;
+}
+
+.nav-link.active {
+    background: linear-gradient(90deg, #f4c45c, #f0a830);
+    color: #0e1d35;
+    font-weight: 700;
+}
+
+.phone-btn {
+    border: 1.5px solid #f4b740;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 16px;
+    border-radius: 25px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: 0.2s;
+}
+
+.phone-btn:hover {
+    background-color: #f4b740;
+    color: #0e1d35;
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 64px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background-color: #162436;
+}
+
+.hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1200px;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(11, 22, 40, 0.92) 0%, rgba(11, 22, 40, 0.65) 45%, rgba(11, 22, 40, 0.25) 100%);
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 90px 8% 40px;
+}
+
+.hero-subtitle {
+    color: #f4b740;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero-title {
+    font-size: 72px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.title-white {
+    color: #ffffff;
+}
+
+.title-gold {
+    color: #f4b740;
+}
+
+.hero-desc {
+    color: #e2e8f0;
+    font-size: 20px;
+    line-height: 1.45;
+    margin-bottom: 34px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.btn-gold {
+    background: linear-gradient(90deg, #f4c45c, #f0a830);
+    color: #0e1d35;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 13px 28px;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+.btn-gold:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    border: 1.5px solid #f4b740;
+    color: #ffffff;
+    background-color: rgba(11, 22, 40, 0.45);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 26px;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+.btn-outline:hover {
+    background-color: rgba(244, 183, 64, 0.15);
+}
+
+.progress-wrapper {
+    position: relative;
+    z-index: 3;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 8% 36px;
+}
+
+.progress-card {
+    background-color: rgba(14, 29, 53, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.progress-info {
+    max-width: 240px;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    padding-right: 20px;
+}
+
+.progress-heading {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.progress-text {
+    font-size: 12px;
+    color: #cbd5e1;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.progress-btn {
+    display: inline-block;
+    border: 1.5px solid #f4b740;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 20px;
+}
+
+.progress-blocks {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+    justify-content: center;
+}
+
+.block-item {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 12px 18px;
+    text-align: center;
+    min-width: 105px;
+}
+
+.block-name {
+    display: block;
+    font-size: 12px;
+    color: #e2e8f0;
+    margin-bottom: 4px;
+}
+
+.block-value {
+    font-size: 24px;
+    font-weight: 800;
+    color: #f4b740;
+    line-height: 1.1;
+}
+
+.block-value span {
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.block-floor {
+    display: block;
+    font-size: 11px;
+    color: #94a3b8;
+    margin: 2px 0 8px;
+}
+
+.mini-bar {
+    width: 100%;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.mini-fill {
+    width: 67%;
+    height: 100%;
+    background: linear-gradient(90deg, #f0a830, #f4c45c);
+    border-radius: 4px;
+}
+
+.progress-stage {
+    min-width: 220px;
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+    padding-left: 24px;
+}
+
+.stage-label {
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.stage-title {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 4px 0 12px;
+}
+
+.stage-bar {
+    width: 100%;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.stage-fill {
+    width: 67%;
+    height: 100%;
+    background: linear-gradient(90deg, #f0a830, #f4c45c);
+    border-radius: 6px;
+}
+
+.stage-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.stage-percent {
+    color: #f4b740;
+    font-weight: 700;
+}
+
+@media (max-width: 550px) {
+    .site-header {
+        padding: 12px 16px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .nav-link {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+    .phone-btn {
+        font-size: 12px;
+        padding: 6px 16px;
+    }
+
+    .hero-content {
+        padding: 40px 20px 30px;
+        text-align: center;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+        letter-spacing: 1px;
+    }
+
+    .hero-desc {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .btn-gold,
+    .btn-outline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .progress-wrapper {
+        padding: 0 16px 24px;
+    }
+
+    .progress-card {
+        flex-direction: column;
+        padding: 20px 16px;
+        gap: 20px;
+    }
+
+    .progress-info {
+        max-width: 100%;
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        padding-right: 0;
+        padding-bottom: 16px;
+        text-align: center;
+    }
+
+    .progress-blocks {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .block-item {
+        min-width: unset;
+        padding: 10px;
+    }
+
+    .progress-stage {
+        width: 100%;
+        min-width: unset;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        padding-left: 0;
+        padding-top: 16px;
+    }
+}
+
